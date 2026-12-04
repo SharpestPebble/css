@@ -1,7 +1,7 @@
 /* ==UserStyle==
  @name          Flat & Dark for RED
  @namespace     github.com/SharpestPebble/css
- @version       2.2.7
+ @version       2.2.8
  @preprocessor  stylus
  @var checkbox disable_effects 'Disable CSS effects' 1
  @var checkbox disable_ratio_colors 'Disable ratio/class colors' 1
@@ -292,7 +292,7 @@
    }
 
    .torrent_table tr.group_torrent td, .torrent_table tr.group td td {
-     border-top-color: none !important;
+     border-top-color: transparent !important;
      border-bottom-color: bg-inset !important;
    }
 
