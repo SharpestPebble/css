@@ -1,7 +1,7 @@
 /* ==UserStyle==
  @name          Flat & Dark for RED
  @namespace     github.com/SharpestPebble/css
- @version       2.2.3
+ @version       2.2.4
  @preprocessor  stylus
  @var checkbox disable_effects 'Disable CSS effects' 1
  @var checkbox disable_ratio_colors 'Disable ratio/class colors' 1
@@ -123,7 +123,7 @@
    }
 
    /* fonts */
-   #collage .comment span, #forums .search_form .cat_list td.forum_cat, #menu ul li, #rules h4, #rules h5, #top10 tr.torrent:not(.gt10_torrent) td:first-of-type, #torrents table:not(.forum_post) .colhead_dark, #upload #showdnu, #userform td:not(.label)>strong, .box h3, .box h4, .box h5, .donation_info_title, .head, .inbox_message .head, .noty_message, .sidebar .colhead_dark, .sidebar .head, :root .tooltipster-content, .torrent_table .group_info, .torrent_table tr.edition, .vertical_space.box .head, body, h1, h2, h3, input[type=email], input[type=password], input[type=search], input[type=text], input[type=url], span.size10, span.size4, span.size5, span.size6, span.size7, span.size8, span.size9, table.forum_post .colhead_dark td, textarea {
+   #collage .comment span, #forums .search_form .cat_list td.forum_cat, #menu ul li, #menu ul li a, #rules h4, #rules h5, #top10 tr.torrent:not(.gt10_torrent) td:first-of-type, #torrents table:not(.forum_post) .colhead_dark, #upload #showdnu, #userform td:not(.label)>strong, .box h3, .box h4, .box h5, .donation_info_title, .head, .inbox_message .head, .noty_message, .sidebar .colhead_dark, .sidebar .head, :root .tooltipster-content, .torrent_table .group_info, .torrent_table tr.edition, .vertical_space.box .head, body, h1, h2, h3, input[type=email], input[type=password], input[type=search], input[type=text], input[type=url], span.size10, span.size4, span.size5, span.size6, span.size7, span.size8, span.size9, table.forum_post .colhead_dark td, textarea {
      font-family: Noto Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif;
    }
 
@@ -192,7 +192,7 @@
      background: bg-panel;
    }
 
-   #better table .rowb, #changelog .changelog_entry, #collage .create_form, #edit_collage, #filter_form, #friends .friends_table, #inbox #messageform table .rowb, #inbox #searchbox, #log_table .rowb, #questions .box2, #reportform, #reports .box, #rules table .rowb, #similar_artist_map, #staff .box, #torrents .edit_form, #torrents .torrent_description, #torrents .vote_matches_table .rowb, #upload #content>div, #upload #dnulist .rowb, #user .edit_form:not(#userform), #userhistory table:not(.forum_post):not(.users_reports_table) .rowb, .collage_table .rowb, .forum_list.border .rowb, .inbox_message, .main_column table.forum_post, .request_table .rowb, .torrent_table .rowb, .torrent_table tr.torrent, .users_reports_table, .vertical_space.box, .wiki_log_table .rowb, table.forum_post, table.staff .rowb {
+   #better table .rowb, #changelog .changelog_entry, #collage .create_form, #edit_collage, #filter_form, #friends .friends_table, #inbox #messageform table .rowb, #inbox #searchbox, #log_table .rowb, #questions .box2, #reportform, #reports .box, #rules table .rowb, #similar_artist_map, #staff .box, #torrents .edit_form, #torrents .torrent_description, #torrents .vote_matches_table .rowb, #upload #content>div, #upload #dnulist .rowb, #user .edit_form:not(#userform), #userhistory table:not(.forum_post):not(.users_reports_table) .rowb, .collage_table .rowb, .forum_list.border .rowb, .inbox_message, .main_column table.forum_post, .request_table .rowb, .torrent_table .rowb, .torrent_table tr.torrent, .users_reports_table, .users_reports_table .rowb, .vertical_space.box, .wiki_log_table .rowb, table.forum_post, table.staff .rowb {
      background: rowb;
    }
 
