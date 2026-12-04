@@ -1,7 +1,7 @@
 /* ==UserStyle==
  @name          Flat & Dark for RED
  @namespace     github.com/SharpestPebble/css
- @version       2.2.4
+ @version       2.2.7
  @preprocessor  stylus
  @var checkbox disable_effects 'Disable CSS effects' 1
  @var checkbox disable_ratio_colors 'Disable ratio/class colors' 1
@@ -188,11 +188,11 @@
      background: bg-panel;
    }
 
-   #artist_information .colhead, #artist_information .head, #better table .rowa, #inbox #messageform table .rowa, #log_table .rowa, #rules table .rowa, #similar_artist_map .colhead, #similar_artist_map .head, #torrents .torrent_description .colhead, #torrents .torrent_description .head, #torrents .vote_matches_table .rowa, #upload #dnulist .rowa, #upload #dnulist tr:not(.colhead):not(.colhead_dark):nth-of-type(2n) td, #userhistory table:not(.forum_post):not(.users_reports_table) .rowa, .collage_table .rowa, .forum_list.border .rowa, .request_table .rowa, .request_table tr:not(.colhead):not(.colhead_dark):nth-of-type(2n) td, .torrent_table .rowa, .users_reports_table .rowa, .wiki_log_table .rowa, table.staff .rowa, #top10 .torrent_table {
+   #artist_information .colhead, #artist_information .head, #better table .rowa, #inbox #messageform table .rowa, #log_table .rowa, #rules table .rowa, #similar_artist_map .colhead, #similar_artist_map .head, #top10 .torrent_table .rowa, #torrents .torrent_description .colhead, #torrents .torrent_description .head, #torrents .vote_matches_table .rowa, #upload #dnulist .rowa, #upload #dnulist tr:not(.colhead):not(.colhead_dark):nth-of-type(2n) td, #userhistory table:not(.forum_post):not(.users_reports_table) .rowa, .collage_table .rowa, .forum_list.border .rowa, .request_table .rowa, .request_table tr:not(.colhead):not(.colhead_dark):nth-of-type(2n) td, .torrent_table .rowa, .users_reports_table .rowa, .wiki_log_table .rowa, table.staff .rowa, #top10 .torrent_table {
      background: bg-panel;
    }
 
-   #better table .rowb, #changelog .changelog_entry, #collage .create_form, #edit_collage, #filter_form, #friends .friends_table, #inbox #messageform table .rowb, #inbox #searchbox, #log_table .rowb, #questions .box2, #reportform, #reports .box, #rules table .rowb, #similar_artist_map, #staff .box, #torrents .edit_form, #torrents .torrent_description, #torrents .vote_matches_table .rowb, #upload #content>div, #upload #dnulist .rowb, #user .edit_form:not(#userform), #userhistory table:not(.forum_post):not(.users_reports_table) .rowb, .collage_table .rowb, .forum_list.border .rowb, .inbox_message, .main_column table.forum_post, .request_table .rowb, .torrent_table .rowb, .torrent_table tr.torrent, .users_reports_table, .users_reports_table .rowb, .vertical_space.box, .wiki_log_table .rowb, table.forum_post, table.staff .rowb {
+   #better table .rowb, #changelog .changelog_entry, #collage .create_form, #edit_collage, #filter_form, #friends .friends_table, #inbox #messageform table .rowb, #inbox #searchbox, #log_table .rowb, #questions .box2, #reportform, #reports .box, #rules table .rowb, #similar_artist_map, #staff .box, #top10 .torrent_table .rowb, #torrents .edit_form, #torrents .torrent_description, #torrents .vote_matches_table .rowb, #upload #content>div, #upload #dnulist .rowb, #user .edit_form:not(#userform), #userhistory table:not(.forum_post):not(.users_reports_table) .rowb, .collage_table .rowb, .forum_list.border .rowb, .inbox_message, .main_column table.forum_post, .request_table .rowb, .torrent_table .rowb, .torrent_table tr.torrent, .users_reports_table, .users_reports_table .rowb, .vertical_space.box, .wiki_log_table .rowb, table.forum_post, table.staff .rowb {
      background: rowb;
    }
 
@@ -254,11 +254,11 @@
    }
 
    .torrent_table td {
-     color: muted;
+     color: muted !important;
      border-top: 1px solid bg-inset !important;
    }
 
-  .edition.group_torrent td.edition_info {
+  .edition.group_torrent td.edition_info, .torrent_table tr.group td {
     border-top: 1px solid bg-inset !important;
    }
 
@@ -292,7 +292,7 @@
    }
 
    .torrent_table tr.group_torrent td, .torrent_table tr.group td td {
-     border-top-color: transparent !important;
+     border-top-color: none !important;
      border-bottom-color: bg-inset !important;
    }
 
@@ -345,6 +345,10 @@
      filter: brightness(1.25);
    }
 
+   #userinfo_minor, #logo {
+     filter: brightness(1.1);
+   }
+
    ul.collage_images li a {
      filter: unset;
    }
@@ -376,15 +380,20 @@
 
    .inbox_message .head, .vertical_space.box .head {
      background: bg-panel;
-     border: 1px solid bg-inset;
+     border: none;
      color: muted;
+     border-bottom: 1px solid bg-inset;
    }
+
+    .inbox_message .body, .vertical_space.box .body {
+     border: none;
+    }
 
    .forum_index a:hover, .tags a:hover {
      color: teal;
    }
 
-   .tags a {
+   .tags a, #ft_toggle {
      color: muted;
    }
 
